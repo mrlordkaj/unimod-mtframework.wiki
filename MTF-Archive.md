@@ -2,7 +2,7 @@ MTF Archive (.arc) is common archive file format used in MTFramework application
 
 # MTF Archive formats
 
-## Header
+## Header format
 
 ```
 struct ArcHeader {
@@ -12,7 +12,7 @@ struct ArcHeader {
 } // total 8 bytes
 ```
 
-## Entries
+## Entries format
 
 ```
 for (header.numEntries) {
@@ -31,8 +31,8 @@ for (header.numEntries) {
 
 | Hash | Extension | Description |
 | --- | --- | --- |
-| 0x241f5deb | tex | texture |
-| 0x7808ea10 | rtex | virtual texture |
-| 0x58a15856 | mod | model |
-| 0x2749c8a8 | mrl | material library |
-| 0x10c460e6 | msg | message |
+| 241f5deb | tex | texture |
+| 7808ea10 | rtex | abstract texture |
+| 58a15856 | mod | model |
+| 2749c8a8 | mrl | material library |
+| 10c460e6 | msg | message |
