@@ -11,20 +11,19 @@ struct ArcHeader {
     uint16 numEntries;
 } // total 8 bytes
 ```
+The `numEntries` is total number of entries that the archive hold. See [ArcEntry](https://github.com/mrlordkaj/unimod-mtframework/wiki/MTF-Archive/_edit#entry-format) for their format.
 
-## Entries format
+## Entry format
 
 ```
-for (header.numEntries) {
-    struct ArcEntry {
-        char[64] entryName; // terminated with \0
-        uint32 extension; // hashcode
-        uint32 sizePacked;
-        uint24 sizeOrigin;
-        uint8 flag;
-        uint32 offset;
-    } // total 80 bytes
-}
+struct ArcEntry {
+	char[64] entryName; // terminated with \0
+	uint32 extension; // hashcode
+	uint32 sizePacked;
+	uint24 sizeOrigin;
+	uint8 flag;
+	uint32 offset;
+} // total 80 bytes
 ```
 
 ## Extension hashes
